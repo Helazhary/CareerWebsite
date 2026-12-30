@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Keep the Books · Chapter 3 · The Balance Sheet</title>
+<link rel="stylesheet" href="style.css">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0F1B2D">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Keep the Books"><meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon.svg">
+<style>.locked #app,.locked #title,.locked #modal{visibility:hidden}#gate{position:fixed;inset:0;z-index:99;background:#0F1B2D;color:#EEF1F6;display:grid;place-items:center;padding:24px}#gate form{display:flex;flex-direction:column;gap:12px;width:min(320px,100%)}#gate h1{font:700 34px/1.1 var(--serif);margin:0 0 8px}#gate input{font:16px var(--sans);padding:12px;border-radius:10px;border:0}#gate .btn{justify-content:center;min-height:48px}#gate p{min-height:1.5em;color:#F0BF77}</style>
+<script src="gate.js"></script>
+</head>
+<body>
+<div id="app">
+  <header id="top">
+    <div class="brand"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="7" fill="#E9A23B"/><g stroke="#E9A23B" stroke-width="2.4" stroke-linecap="round"><path d="M16 2v4M16 26v4M2 16h4M26 16h4M6 6l3 3M23 23l3 3M6 26l3-3M23 9l3-3"/></g></svg>Keep the Books</div>
+    <div class="lvl"><small id="lvlNo">Chapter 3</small><b id="lvlName">Sunny Bakery</b></div>
+    <div id="cal"><span class="m">DEC</span><span class="d">31</span><span class="y">2025</span></div>
+    <div id="progress"></div>
+    <div id="stars">★ 0</div>
+    <button class="tb" id="btnMap">Map</button><button class="tb" id="btnGloss">Glossary</button><button class="tb" id="btnSlides">Slides</button><button class="tb" id="btnSet">Settings</button>
+  </header>
+  <main id="play">
+    <section id="left">
+      <div id="scene"></div>
+      <div id="coach"><span class="av">C</span><div class="txt" id="coachTxt"></div><div class="ctl hide" id="coachCtl"><button id="cPause" title="Pause or play (space)"></button><button id="cNext" title="Next sentence (→)"></button><button id="cSkip" title="Skip the briefing"></button></div></div>
+      <div id="stage"></div>
+    </section>
+    <section id="right">
+      <div id="boardWrap">
+        <div id="boardHead"><div class="ttl"><h2>Balance sheet</h2><p>Sunny Bakery · <span id="asof">as of 31 Dec 2025</span> · $ thousands</p></div><div id="scaleBox"></div><div class="bal" id="balChip">✓ Balanced</div></div>
+        <div id="board"></div>
+        <div id="bin" class="hide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg>Not on the balance sheet</div>
+      </div>
+      <div id="dock">
+        <div class="tabs"><button data-tab="is" class="on">Income statement · 2026</button><button data-tab="journal">Journal</button><span class="sp"></span><span class="note">$ thousands</span></div>
+        <div class="pane" id="isPane"></div>
+        <div class="pane hide" id="jrnPane"></div>
+      </div>
+    </section>
+    <div id="phDock"></div>
+    <nav id="phTabs" aria-label="Views"><button data-v="task">Task</button><button data-v="a">Assets</button><button data-v="le">Liabilities<br>&amp; equity</button><button data-v="is">Income</button><button data-v="j">Journal</button></nav>
+  </main>
+</div>
+<div id="spot"></div><div id="ring"></div>
+<div id="modal"></div>
+<div id="pop"></div><div id="toast"></div>
+<aside id="gloss"><header><div style="display:flex;justify-content:space-between;align-items:center"><h2>Glossary</h2><button class="btn ghost sm" id="gClose">Close</button></div><input id="gq" placeholder="Search a term or acronym…"></header><div class="list" id="glist"></div></aside>
+<div id="title" class="hide"></div>
+<div id="turn"><b>Turn your phone upright</b><span>The game needs the height.</span></div>
+<script src="gsap.min.js"></script>
+<script src="ledger.js"></script>
+<script src="glossary.js"></script>
+<script src="content1.js"></script>
+<script src="content2.js"></script>
+<script src="voice/index.js" onerror="window.VOICE={}"></script>
+<script src="scene.js"></script>
+<script src="real.js"></script>
+<script src="mini.js"></script>
+<script src="engine.js"></script>
+<script src="offline.js"></script>
+</body>
+</html>

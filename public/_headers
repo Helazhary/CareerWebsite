@@ -16,3 +16,7 @@
 
 /media/*
   Cache-Control: public, max-age=604800
+
+# The accounting game: unlisted, and always re-checked so updates arrive.
+/books/*
+  X-Robots-Tag: noindex, nofollow

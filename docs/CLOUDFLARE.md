@@ -70,6 +70,13 @@ locally with `npm run build && cat out/_headers`.
 - Build logs: Worker → **Deployments** → **View build**.
 - Roll back: **Deployments** → find a known-good version → **Rollback**.
 
+## The game at /books
+
+`public/books/` is a self-contained static game, built elsewhere and copied in.
+Never edit it by hand: it is generated, and its service worker lists every file.
+Nothing on the site links to it. Its password screen is a light lock, not
+security, since this repository is public.
+
 ## Troubleshooting
 
 **Every build fails and the live site is a Hello World.**
